@@ -150,7 +150,7 @@ Farm records for livestock owners: animals and flocks, births and breeding repor
   <a href="https://tech.tanzaniteauto.com"><img src="https://img.shields.io/badge/Open%20tech.tanzaniteauto.com-151515?style=for-the-badge" height="32" alt="Open tech.tanzaniteauto.com"/></a>
 </p>
 
-Website of the software company where I am a member: four languages with Arabic right to left, a content manager, customer accounts, a website-check tool and client forms followed live. The "Our Work" page there is where this section's design comes from.
+Website of the software company where I am a member: four languages with Arabic right to left, a content manager, customer accounts, a website-check tool, client forms followed live, and an owner panel with a light switch for each hosted system. The "Our Work" page there is where this section's design comes from.
 
 <p><sub>Next.js 16 · PostgreSQL · Docker · AWS</sub></p>
 
