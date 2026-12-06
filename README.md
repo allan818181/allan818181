@@ -112,7 +112,7 @@ A multilingual car sales platform with a public storefront and three portals (cu
 | **Invoicing** | Replaced the sales team's Google Apps Script invoice system: numbered invoices with HS codes, PDF generation, email delivery to customers through Amazon SES, paid and overdue tracking, audit history; every legacy invoice and 384 audit events imported by a repeatable script; staff Android app (Capacitor) moved to the new system |
 | **Delivery** | GitHub Actions builds a Docker image, pushes it to ECR and deploys through SSM; database migrations run automatically; a failed health check rolls back to the previous version |
 | **Security** | Short-lived OIDC credentials (no long-lived AWS keys), least-privilege IAM, no open SSH port (SSM only), HSTS/CSP headers, rate limiting, role-based access |
-| **Operations** | Daily server snapshots and database dumps to S3, health checks, query monitoring, and cost tuning (e.g. moving every system from EC2 and a hosted database to one server with about 1.5 minutes of downtime) |
+| **Operations** | Daily server snapshots and database dumps to S3, health checks, query monitoring, cost tuning (e.g. moving every system from EC2 and a hosted database to one server with about 1.5 minutes of downtime), and a power switch per site: one tap takes a single system offline at the web server while the app keeps running, with no reload and no effect on the others |
 
 <p><sub>Next.js · TypeScript · Prisma · PostgreSQL · Redis · Docker · AWS Lightsail, S3, CloudFront, IAM, SSM · GitHub Actions</sub></p>
 
