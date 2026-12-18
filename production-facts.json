@@ -8,7 +8,7 @@
     {"name": "Jehovah Jireh Orphanage", "note": "foundation website", "host": "jjof.tanzaniteauto.com", "healthUrl": "https://jjof.tanzaniteauto.com/api/health"},
     {"name": "Shamba Langu", "note": "farm records app", "host": "d.tanzaniteauto.com", "healthUrl": "https://d.tanzaniteauto.com/api/health"},
     {"name": "MLJ Legacy Services", "note": "company website", "host": "mj.tanzaniteauto.com", "healthUrl": "https://mj.tanzaniteauto.com/api/health"},
-    {"name": "Tanzanite Tech Solutions", "note": "company website", "host": "tech.tanzaniteauto.com", "healthUrl": "https://tech.tanzaniteauto.com"},
+    {"name": "Tanzanite Tech Solutions", "note": "company website", "host": "tech.tanzaniteauto.com", "healthUrl": "https://tech.tanzaniteauto.com/api/health"},
     {"name": "Portfolio", "note": "S3 + CloudFront", "host": "allan.tanzaniteauto.com", "healthUrl": "https://allan.tanzaniteauto.com"}
   ]
 }
