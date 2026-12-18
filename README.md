@@ -115,7 +115,7 @@ The website of a registered orphan care NGO in Vikonje, Dodoma, managed together
 <a href="https://kuona.tanzaniteauto.com"><img src="assets/work/plate-kuona.webp" width="100%" alt="Kuona Africa Safaris: safari company website, Arusha. 27 itineraries, 9 languages, 15 video clips of Tanzania, 73 old addresses kept alive"/></a>
 
 <p>
-  <a href="https://allan.tanzaniteauto.com/#safari"><img src="https://img.shields.io/badge/Read%20the%20case%20study-ffbe3c?style=for-the-badge" height="32" alt="Read the case study"/></a>
+  <a href="https://tech.tanzaniteauto.com/work/kuona-africa-safaris"><img src="https://img.shields.io/badge/Read%20the%20case%20study-ffbe3c?style=for-the-badge" height="32" alt="Read the case study"/></a>
   <a href="https://kuona.tanzaniteauto.com"><img src="https://img.shields.io/badge/Open%20kuona.tanzaniteauto.com-3d1f17?style=for-the-badge" height="32" alt="Open kuona.tanzaniteauto.com"/></a>
 </p>
 
