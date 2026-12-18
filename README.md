@@ -112,6 +112,27 @@ The website of a registered orphan care NGO in Vikonje, Dodoma, managed together
 
 <br/>
 
+<a href="https://kuona.tanzaniteauto.com"><img src="assets/work/plate-kuona.webp" width="100%" alt="Kuona Africa Safaris: safari company website, Arusha. 27 itineraries, 9 languages, 15 video clips of Tanzania, 73 old addresses kept alive"/></a>
+
+<p>
+  <a href="https://allan.tanzaniteauto.com/#safari"><img src="https://img.shields.io/badge/Read%20the%20case%20study-ffbe3c?style=for-the-badge" height="32" alt="Read the case study"/></a>
+  <a href="https://kuona.tanzaniteauto.com"><img src="https://img.shields.io/badge/Open%20kuona.tanzaniteauto.com-3d1f17?style=for-the-badge" height="32" alt="Open kuona.tanzaniteauto.com"/></a>
+</p>
+
+A new website for a safari and Kilimanjaro operator in Arusha. The old one was a WordPress theme with its demo pages still online, social icons pointing to the theme seller and no prices.
+
+| | What I built |
+|---|---|
+| **Trips** | 27 itineraries, each with prices, a route map, a day-by-day plan, lodges and practical information; price tables per person by season, lodge level and group size |
+| **Discover** | Kilimanjaro routes, a Great Migration guide, national parks and islands, a film behind the home page and a 15-clip "Tanzania in motion" video mosaic with a full-screen viewer |
+| **Enquiries** | Trip planner, travel proposal request, newsletter, wishlist and chat; messages reach the team through Amazon SES with a copy to the guest, and fall back to the mail app if sending fails |
+| **For every visitor** | English plus 8 languages through a translation menu, cookie consent before the live chat loads, an accessibility menu, and every page checked at 390 px phone width |
+| **Delivery** | Type check and lint gate, keyless OIDC to ECR, deploy over SSM with a health check and automatic rollback; 73 old WordPress addresses redirected permanently so no link breaks |
+
+<p><sub>Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · Docker · Caddy · Amazon Lightsail, ECR, SSM, SES · GitHub Actions</sub></p>
+
+<br/>
+
 <a href="https://tanzaniteauto.com"><img src="assets/work/plate-tz.webp" width="100%" alt="Tanzanite Auto Traders: vehicle sales platform. 15,000+ vehicles, 313,000+ photos on a CDN, 7 languages, AWS with zero stored keys"/></a>
 
 <p>
