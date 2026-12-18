@@ -25,7 +25,7 @@ I'm a full-stack engineer who also owns what happens after the code is written: 
 
 ## Selected work
 
-<a href="https://tech.tanzaniteauto.com/work"><img src="assets/work/stage.webp" width="100%" alt="Selected work, 7 systems: real systems, built and running today. School Management System, Jehovah Jireh Learning Center, Tanzanite Auto Traders, MLJ Legacy Services, Shamba Langu, Tanzanite Tech Solutions and Portfolio, each shown in its own colours with its real screens"/></a>
+<a href="https://tech.tanzaniteauto.com/work"><img src="assets/work/stage.webp" width="100%" alt="Selected work, 9 systems: real systems, built and running today. School Management System, Jehovah Jireh Learning Center, Jehovah Jireh Orphanage Foundation, Kuona Africa Safaris, Tanzanite Auto Traders, MLJ Legacy Services, Shamba Langu, Tanzanite Tech Solutions and Portfolio, each shown in its own colours with its real screens"/></a>
 
 <p align="center"><sub>Every system here is online and runs on infrastructure I set up. Client code is private, so these are the real screens; the school system and farm app show sample data.</sub></p>
 
