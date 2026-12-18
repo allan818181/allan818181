@@ -12,7 +12,7 @@
 I'm a full-stack engineer who also owns what happens after the code is written: infrastructure, deployments, security and monitoring.
 
 - **Right now:** I build and run the production platform of **Tanzanite Auto Traders**, a Japanese used car sales company (Tokyo HQ, East Africa Regional Office in Dar es Salaam).
-- **Latest work:** a multi-school **School Management System**, and the website and school system of **Jehovah Jireh Learning Center** in Dodoma, joined by one login.
+- **Latest work:** the new website of **Kuona Africa Safaris**, an Arusha safari operator; the website of the **Jehovah Jireh Orphanage Foundation**; a multi-school **School Management System**; and the website and school system of **Jehovah Jireh Learning Center** in Dodoma, joined by one login.
 - **Member of [Tanzanite Tech Solutions](https://tech.tanzaniteauto.com):** a Tanzanian software company. I work on software and cloud engineering.
 - **How I work:** typed code, small reviewed commits, infrastructure as scripts, nothing manual that a pipeline can do.
 - **Stack:** web (Next.js, React), mobile (React Native, Flutter), backend (Node.js, Django), cloud (AWS, Docker, GitHub Actions).
