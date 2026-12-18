@@ -92,6 +92,26 @@ The website and school system of an English medium pre and primary school in Vik
 
 <br/>
 
+<a href="https://jjof.tanzaniteauto.com/en"><img src="assets/work/plate-jjof.webp" width="100%" alt="Jehovah Jireh Orphanage Foundation: orphan care foundation website, Dodoma. 92 whole photos, 2 languages, 1 manager with the school, AWS"/></a>
+
+<p>
+  <a href="https://tech.tanzaniteauto.com/work/jehovah-jireh-orphanage-foundation"><img src="https://img.shields.io/badge/Read%20the%20case%20study-f6e7c8?style=for-the-badge" height="32" alt="Read the case study"/></a>
+  <a href="https://jjof.tanzaniteauto.com/en"><img src="https://img.shields.io/badge/Open%20jjof.tanzaniteauto.com-a51e19?style=for-the-badge" height="32" alt="Open jjof.tanzaniteauto.com"/></a>
+</p>
+
+The website of a registered orphan care NGO in Vikonje, Dodoma, managed together with the school above.
+
+| | What I built |
+|---|---|
+| **Website** | Its story, the care it gives, a computer project appeal with a budget table, photo albums and ways to give (including any amount), in Kiswahili and English with a sliding language switch |
+| **Photos** | 92 photos always shown whole, never cropped: natural sizes, masonry albums and an edge-to-edge photo strip that loops |
+| **One manager** | Edited from the school's own manager: a "Websites" switch, a server-side proxy with a shared key that the web server strips from any outside request |
+| **Care** | Kept out of search engines until the guardians' photo consent and the foundation's own domain are in place |
+
+<p><sub>Next.js · TypeScript · Docker · Caddy · Amazon Lightsail · GitHub Actions</sub></p>
+
+<br/>
+
 <a href="https://tanzaniteauto.com"><img src="assets/work/plate-tz.webp" width="100%" alt="Tanzanite Auto Traders: vehicle sales platform. 15,000+ vehicles, 313,000+ photos on a CDN, 7 languages, AWS with zero stored keys"/></a>
 
 <p>
