@@ -197,13 +197,13 @@ Website of the software company where I am a member: four languages with Arabic 
 
 <br/>
 
-<a href="https://allan.tanzaniteauto.com"><img src="assets/work/plate-pf.webp" width="100%" alt="Portfolio: engineer portfolio. 7 live systems, 1 CloudFormation template, S3 and CloudFront, accessibility score 100"/></a>
+<a href="https://allan.tanzaniteauto.com"><img src="assets/work/plate-pf.webp" width="100%" alt="Portfolio: engineer portfolio. 8 live systems to open, 1 CloudFormation template, 0 stored AWS keys, 3 case studies"/></a>
 
 <p>
   <a href="https://allan.tanzaniteauto.com"><img src="https://img.shields.io/badge/Open%20allan.tanzaniteauto.com-0f1d3a?style=for-the-badge" height="32" alt="Open allan.tanzaniteauto.com"/></a>
 </p>
 
-Case studies, real incidents and how each system is run. A static site on S3 and CloudFront, built from one CloudFormation template.
+Case studies (the car platform, the school platform and the safari website), real incidents and how each system is run. A static site on S3 and CloudFront, built from one CloudFormation template.
 
 <p><sub>HTML · CloudFormation · S3 · CloudFront · GitHub Actions</sub></p>
 
