@@ -5,7 +5,7 @@
     {"name": "School Management System", "note": "multi-school platform", "host": "shule.tanzaniteauto.com", "healthUrl": "https://shule.tanzaniteauto.com/api/health"},
     {"name": "Jehovah Jireh school", "note": "school website", "host": "jsch.tanzaniteauto.com", "healthUrl": "https://jsch.tanzaniteauto.com/api/health"},
     {"name": "Kuona Africa Safaris", "note": "safari company website", "host": "kuona.tanzaniteauto.com", "healthUrl": "https://kuona.tanzaniteauto.com/api/health"},
-    {"name": "Jehovah Jireh Orphanage", "note": "foundation website", "host": "jjof.tanzaniteauto.com", "healthUrl": "https://jjof.tanzaniteauto.com/api/health"},
+    {"name": "Jehovah Jireh Orphanage", "note": "foundation website", "host": "jehovahjirehfoundation.or.tz", "healthUrl": "https://jehovahjirehfoundation.or.tz/api/health"},
     {"name": "Shamba Langu", "note": "farm records app", "host": "d.tanzaniteauto.com", "healthUrl": "https://d.tanzaniteauto.com/api/health"},
     {"name": "MLJ Legacy Services", "note": "company website", "host": "mj.tanzaniteauto.com", "healthUrl": "https://mj.tanzaniteauto.com/api/health"},
     {"name": "Tanzanite Tech Solutions", "note": "company website", "host": "tech.tanzaniteauto.com", "healthUrl": "https://tech.tanzaniteauto.com/api/health"},
