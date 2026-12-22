@@ -92,11 +92,11 @@ The website and school system of an English medium pre and primary school in Vik
 
 <br/>
 
-<a href="https://jjof.tanzaniteauto.com/en"><img src="assets/work/plate-jjof.webp" width="100%" alt="Jehovah Jireh Orphanage Foundation: orphan care foundation website, Dodoma. 92 whole photos, 2 languages, 1 manager with the school, AWS"/></a>
+<a href="https://jehovahjirehfoundation.or.tz/en"><img src="assets/work/plate-jjof.webp" width="100%" alt="Jehovah Jireh Orphanage Foundation: orphan care foundation website, Dodoma. 92 whole photos, 2 languages, 1 manager with the school, AWS"/></a>
 
 <p>
   <a href="https://tech.tanzaniteauto.com/work/jehovah-jireh-orphanage-foundation"><img src="https://img.shields.io/badge/Read%20the%20case%20study-f6e7c8?style=for-the-badge" height="32" alt="Read the case study"/></a>
-  <a href="https://jjof.tanzaniteauto.com/en"><img src="https://img.shields.io/badge/Open%20jjof.tanzaniteauto.com-a51e19?style=for-the-badge" height="32" alt="Open jjof.tanzaniteauto.com"/></a>
+  <a href="https://jehovahjirehfoundation.or.tz/en"><img src="https://img.shields.io/badge/Open%20jehovahjirehfoundation.or.tz-a51e19?style=for-the-badge" height="32" alt="Open jehovahjirehfoundation.or.tz"/></a>
 </p>
 
 The website of a registered orphan care NGO in Vikonje, Dodoma, managed together with the school above.
