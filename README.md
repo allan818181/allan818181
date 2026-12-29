@@ -12,7 +12,7 @@
 I'm a full-stack engineer who also owns what happens after the code is written: infrastructure, deployments, security and monitoring.
 
 - **Right now:** I build and run the production platform of **Tanzanite Auto Traders**, a Japanese used car sales company (Tokyo HQ, East Africa Regional Office in Dar es Salaam).
-- **Latest work:** the new website of **Kuona Africa Safaris**, an Arusha safari operator; the website of the **Jehovah Jireh Orphanage Foundation**; a multi-school **School Management System**; and the website and school system of **Jehovah Jireh Learning Center** in Dodoma, joined by one login.
+- **Latest work:** two safari websites, **[Kuona Africa Safaris](https://kuonaafricasafaris.com)** (now live on its own domain) and **[Fuata Alice Safaris](https://alice.jehovahjirehlc.cc)**; the website of the **Jehovah Jireh Orphanage Foundation**; a multi-school **School Management System**; and the website and school system of **Jehovah Jireh Learning Center** in Dodoma, joined by one login.
 - **Member of [Tanzanite Tech Solutions](https://tech.tanzaniteauto.com):** a Tanzanian software company. I work on software and cloud engineering.
 - **How I work:** typed code, small reviewed commits, infrastructure as scripts, nothing manual that a pipeline can do.
 - **Stack:** web (Next.js, React), mobile (React Native, Flutter), backend (Node.js, Django), cloud (AWS, Docker, GitHub Actions).
@@ -25,7 +25,7 @@ I'm a full-stack engineer who also owns what happens after the code is written: 
 
 ## Selected work
 
-<a href="https://tech.tanzaniteauto.com/work"><img src="assets/work/stage.webp" width="100%" alt="Selected work, 9 systems: real systems, built and running today. School Management System, Jehovah Jireh Learning Center, Jehovah Jireh Orphanage Foundation, Kuona Africa Safaris, Tanzanite Auto Traders, MLJ Legacy Services, Shamba Langu, Tanzanite Tech Solutions and Portfolio, each shown in its own colours with its real screens"/></a>
+<a href="https://tech.tanzaniteauto.com/work"><img src="assets/work/stage.webp" width="100%" alt="Selected work, 10 systems: real systems, built and running today. School Management System, Jehovah Jireh Learning Center, Jehovah Jireh Orphanage Foundation, Kuona Africa Safaris, Fuata Alice Safaris, Tanzanite Auto Traders, MLJ Legacy Services, Shamba Langu, Tanzanite Tech Solutions and Portfolio, each shown in its own colours with its real screens"/></a>
 
 <p align="center"><sub>Every system here is online and runs on infrastructure I set up. Client code is private, so these are the real screens; the school system and farm app show sample data.</sub></p>
 
@@ -112,24 +112,45 @@ The website of a registered orphan care NGO in Vikonje, Dodoma, managed together
 
 <br/>
 
-<a href="https://kuona.tanzaniteauto.com"><img src="assets/work/plate-kuona.webp" width="100%" alt="Kuona Africa Safaris: safari company website, Arusha. 27 itineraries, 9 languages, 15 video clips of Tanzania, 73 old addresses kept alive"/></a>
+<a href="https://kuonaafricasafaris.com"><img src="assets/work/plate-kuona.webp" width="100%" alt="Kuona Africa Safaris: safari company website, Arusha. 41 trips with prices, 12 languages, 304 pages in the sitemap, 92 old addresses kept alive"/></a>
 
 <p>
-  <a href="https://tech.tanzaniteauto.com/work/kuona-africa-safaris"><img src="https://img.shields.io/badge/Read%20the%20case%20study-ffbe3c?style=for-the-badge" height="32" alt="Read the case study"/></a>
-  <a href="https://kuona.tanzaniteauto.com"><img src="https://img.shields.io/badge/Open%20kuona.tanzaniteauto.com-3d1f17?style=for-the-badge" height="32" alt="Open kuona.tanzaniteauto.com"/></a>
+  <a href="https://tech.tanzaniteauto.com/work/kuona-africa-safaris"><img src="https://img.shields.io/badge/Read%20the%20case%20study-f9b56d?style=for-the-badge" height="32" alt="Read the case study"/></a>
+  <a href="https://kuonaafricasafaris.com"><img src="https://img.shields.io/badge/Open%20kuonaafricasafaris.com-0f3f47?style=for-the-badge" height="32" alt="Open kuonaafricasafaris.com"/></a>
 </p>
 
-A new website for a safari and Kilimanjaro operator in Arusha. The old one was a WordPress theme with its demo pages still online, social icons pointing to the theme seller and no prices.
+The website of a safari and Kilimanjaro operator in Arusha. It replaced a WordPress theme that still had its demo pages online and no prices, and now runs on the company's own domain.
 
 | | What I built |
 |---|---|
-| **Trips** | 27 itineraries, each with prices, a route map, a day-by-day plan, lodges and practical information; price tables per person by season, lodge level and group size |
-| **Discover** | Kilimanjaro routes, a Great Migration guide, national parks and islands, a film behind the home page and a 15-clip "Tanzania in motion" video mosaic with a full-screen viewer |
-| **Enquiries** | Trip planner, travel proposal request, newsletter, wishlist and chat; messages reach the team through Amazon SES with a copy to the guest, and fall back to the mail app if sending fails |
-| **For every visitor** | English plus 8 languages through a translation menu, cookie consent before the live chat loads, an accessibility menu, and every page checked at 390 px phone width |
-| **Delivery** | Type check and lint gate, keyless OIDC to ECR, deploy over SSM with a health check and automatic rollback; 73 old WordPress addresses redirected permanently so no link breaks |
+| **Trips** | 41 trips, each with a day-by-day plan, lodges and practical information; prices by season, comfort and group size, and a calculator for the exact dates |
+| **Team dashboard** | Every request in one place, quotations with a PDF and a personal link the guest accepts online, and editing of texts, photos, blog and reviews without a developer |
+| **Weak internet** | Visited pages and photos stay on the device, so they open again with a slow line or none; films load only on a good line |
+| **The move** | WordPress replaced on the live domain with the company's mailboxes untouched; 92 old addresses redirected permanently; Google PageSpeed 100 in all four scores on a phone on launch day |
+| **Delivery** | Type check and lint gate, keyless OIDC to ECR, deploy over SSM with a health check and automatic rollback, Cloudflare in front |
 
-<p><sub>Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · Docker · Caddy · Amazon Lightsail, ECR, SSM, SES · GitHub Actions</sub></p>
+<p><sub>Next.js 16 · React 19 · TypeScript · Tailwind CSS 4 · SQLite · Docker · Cloudflare · Amazon Lightsail, ECR, SSM, SES · GitHub Actions</sub></p>
+
+<br/>
+
+<a href="https://alice.jehovahjirehlc.cc"><img src="assets/work/plate-alice.webp" width="100%" alt="Fuata Alice Safaris: safari company website, Tanzania. 70 private trips, 12 languages, 24 places on real maps, 15 animals and where to see them"/></a>
+
+<p>
+  <a href="https://allan.tanzaniteauto.com/#alice"><img src="https://img.shields.io/badge/Read%20the%20case%20study-f9ab28?style=for-the-badge" height="32" alt="Read the case study"/></a>
+  <a href="https://alice.jehovahjirehlc.cc"><img src="https://img.shields.io/badge/Open%20alice.jehovahjirehlc.cc-371304?style=for-the-badge" height="32" alt="Open alice.jehovahjirehlc.cc"/></a>
+</p>
+
+A second safari website with its own design from the first line of CSS. *Fuata* is Swahili for *follow*: a guest sees every day, the real roads and a guide price before writing a single e-mail. It is online as a preview until the company has its own domain.
+
+| | What I built |
+|---|---|
+| **Trips** | 70 private trips and 16 day trips with their own stories and photos; guide prices from one model built on the official park fees |
+| **Discover** | A finder that starts from the animals a guest wants to see, the great migration month by month, Kilimanjaro routes compared, and 24 places on real maps |
+| **Planning** | A planner that shows days and price while the guest chooses, a PDF of any trip, saved trips side by side and a packing list |
+| **Languages** | 12 languages, with Chinese set in its own typeface and loaded only where it is needed |
+| **Private desk** | Request, quotation, deposit, journey and review in one place for the team |
+
+<p><sub>Next.js 16 · React 19 · TypeScript · plain CSS · Leaflet · Docker · Caddy · Amazon Lightsail, ECR, SSM, SES · GitHub Actions</sub></p>
 
 <br/>
 
@@ -197,13 +218,13 @@ Website of the software company where I am a member: four languages with Arabic 
 
 <br/>
 
-<a href="https://allan.tanzaniteauto.com"><img src="assets/work/plate-pf.webp" width="100%" alt="Portfolio: engineer portfolio. 8 live systems to open, 1 CloudFormation template, 0 stored AWS keys, 3 case studies"/></a>
+<a href="https://allan.tanzaniteauto.com"><img src="assets/work/plate-pf.webp" width="100%" alt="Portfolio: engineer portfolio. 9 live systems to open, 1 CloudFormation template, 0 stored AWS keys, 4 case studies"/></a>
 
 <p>
   <a href="https://allan.tanzaniteauto.com"><img src="https://img.shields.io/badge/Open%20allan.tanzaniteauto.com-0f1d3a?style=for-the-badge" height="32" alt="Open allan.tanzaniteauto.com"/></a>
 </p>
 
-Case studies (the car platform, the school platform and the safari website), real incidents and how each system is run. A static site on S3 and CloudFront, built from one CloudFormation template.
+Case studies (the car platform, the school platform and two safari websites), real incidents and how each system is run. A static site on S3 and CloudFront, built from one CloudFormation template.
 
 <p><sub>HTML · CloudFormation · S3 · CloudFront · GitHub Actions</sub></p>
 
